@@ -1,47 +1,12 @@
-# Samuel Demir – Website
+# Samuel Demir
 
-Lokale Kopie von https://samueldemir.framer.website/ mit den originalen Bildern,
-Schriften, responsiven Layouts und ausgelieferten Framer-Animationen.
+[https://samuel-demir.ch](https://samuel-demir.ch)
 
-## Lokal öffnen
+Ich bin Senior Data Engineer und Architect in der Schweiz. Mein Lebenslauf wird auf GitHub Pages gehostet.
 
-Im Projektverzeichnis ausführen:
-
-```bash
-python3 -m http.server 8080 --bind 127.0.0.1
-```
-
-Anschließend http://127.0.0.1:8080 öffnen. Mit `Ctrl+C` beenden.
-Die Seite über einen Webserver öffnen; ES-Module funktionieren bei direktem
-Öffnen von `index.html` über `file://` nicht zuverlässig.
-
-## Dateien
-
-- `index.html`: Originalinhalte, Layout und Einstiegsseite.
-- `assets`: lokal gespeicherte Bilder, Schriften und JavaScript-Dateien.
-- `assets/manifest.json`: Zuordnung der Original-URLs zu den lokalen Dateien.
-- `tools/mirror.py`: aktualisiert die Kopie von der veröffentlichten Vorlage.
-
-Für statisches Hosting den Inhalt dieses Ordners bereitstellen. Es sind weder
-ein Build-Schritt noch Node.js-Abhängigkeiten erforderlich. `.mjs`-Dateien
-müssen mit einem JavaScript-MIME-Type ausgeliefert werden.
-
-## Aktualisieren
-
-```bash
-python3 tools/mirror.py
-```
-
-Benötigt Python 3, `curl` und Internetzugriff. Die Aktualisierung überschreibt
-`index.html` und die zugehörigen Ressourcen mit der dann veröffentlichten Version.
-
-Der Export enthält die lokalen Laufzeitdateien für Layout, Animationen und
-Projektliste. Der Exporter entfernt den Framer-Editor, das Badge,
-Tracking-Skripte und den ungenutzten Suchindex.
-
-## Geprüft
-
-In Chrome bei 1440, 1000 und 390 Pixel Bildschirmbreite geprüft: Schreibanimation,
-Zähler, Scroll-Einblendungen, Social-Media-Symbole und „Load More“. Auch nach dem
-Nachladen aller Projekte gab es bei gesperrten externen Netzwerkzugriffen keine
-Browserfehler, fehlenden Bilder oder horizontalen Überläufe.
+- [LinkedIn](https://www.linkedin.com/in/samuel-demir-103b97182)
+- [GitHub](https://github.com/samueldemir)
+- [YouTube](https://www.youtube.com/channel/UCO09HVgAgTHZT4AW829WAoA)
+- [Stack Overflow](https://stackoverflow.com/users/11247816/samuel-demir)
+- [XING](https://www.xing.com/profile/Samuel_Demir)
+- [thelittlegoldsmith.ch](https://www.thelittlegoldsmith.ch/de/)
