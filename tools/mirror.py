@@ -333,7 +333,12 @@ def add_page_metadata(text):
             },
         ],
     }
-    text = re.sub(r'<title>[^<]*</title>', lambda _: f'<title>{html.escape(SITE_TITLE)}</title>', text, count=1)
+    text = re.sub(
+        r'<title>[^<]*</title>',
+        lambda _: f'<title>{html.escape(SITE_TITLE)}</title>\n'
+                  '    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">',
+        text, count=1,
+    )
     for key, value in (
         ('name="description"', SITE_DESCRIPTION),
         ('property="og:title"', SITE_TITLE),
